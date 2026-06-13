@@ -1,6 +1,11 @@
 #ifndef MONSTER_H
 #define MONSTER_H
 #include <string> 
+#include <vector>
+#include <string>
+
+class item;
+class StatusEffect;
 
 class Monster
 {
@@ -8,6 +13,8 @@ private:
     std::string name;
     int hp;
     int strength;
+    std::vector<StatusEffect*> statuses;
+    std::vector<Item*> items;
 
 public:
     Monster(std::string name, int hp, int strength);
@@ -18,6 +25,14 @@ public:
 
     void takeDamage(int damage);
     bool isAlive();
+
+    void addItem(Item* item);
+    void addStatus(StatusEffect* status);
+
+    std::vector<Item*>& getItems();
+    std::vector<StatusEffect*>& getStatuses();
+
+    void processStatuses();
 };
 
 #endif
