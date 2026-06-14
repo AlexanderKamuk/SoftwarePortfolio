@@ -4,11 +4,13 @@
 #include <vector>
 #include "Monster.h"
 
+class Item;
+
 class Character {
 private:
     std::string name;
     std::vector<Monster> monsters; 
-
+    std::vector<Item*> inventory;
 public:
     Character(std::string name);
 
