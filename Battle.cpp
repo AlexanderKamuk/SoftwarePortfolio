@@ -1,48 +1,37 @@
 #include "Battle.h"
 #include <cstdlib>
 #include <iostream>
+#include "Item.h"
 
 bool Battle::fight(Monster& playerMonster, Monster& enemyMonster) {
     bool playerTurn = rand() % 2;
 
+
     while(playerMonster.isAlive() && enemyMonster.isAlive()) {
 
-            
-        if(playerTurn)
-        {
-            std::cout
-                << playerMonster.getName()
-                << " attacks "
-                << enemyMonster.getName()
-                << std::endl;
+        playerMonster.processStatuses();
+        enemyMonster.processStatuses();
+        if(!playerMonster.isAlive() || !enemyMonster.isAlive()) {
+            break;
+        }   
+        if(playerTurn) {
+            if(!playerMonster.getItems().empty()) {
+                Item* item = playerMonster.getItems()[0];
 
-            enemyMonster.takeDamage(
-                playerMonster.getStrength()
-            );
+                item->use(playerMonster, enemyMonster);
 
-            std::cout
-                << enemyMonster.getName()
-                << " HP: "
-                << enemyMonster.getHp()
-                << std::endl;
-        }
-        else
-        {
-            std::cout
-                << enemyMonster.getName()
-                << " attacks "
-                << playerMonster.getName()
-                << std::endl;
+                playerMonster.getItems().erase(playerMonster.getItems().begin());
+                delete item;
 
-            playerMonster.takeDamage(
-                enemyMonster.getStrength()
-            );
+                std::cout << "Used item!\n";
+            }
 
-            std::cout
-                << playerMonster.getName()
-                << " HP: "
-                << playerMonster.getHp()
-                << std::endl;
+            std::cout << playerMonster.getName()
+                    << " attacks "
+                    << enemyMonster.getName()
+                    << std::endl;
+
+            enemyMonster.takeDamage(playerMonster.getStrength());
         }    
 
         playerTurn = !playerTurn;

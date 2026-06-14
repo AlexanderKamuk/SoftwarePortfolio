@@ -6,7 +6,7 @@ PoisonStatus::PoisonStatus()
 {
 }
 
-void PoisonStatus::apply(Monster& monster)
+void PoisonStatus::onTurn(Monster& monster)
 {
     monster.takeDamage(1);
 }

@@ -8,8 +8,7 @@ class FireBomb : public Item
 public:
     FireBomb();
 
-    void use(Monster& user,
-             Monster& target) override;
+    void use(Monster& user, Monster& target) override;
 };
 
 #endif

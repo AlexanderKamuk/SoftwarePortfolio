@@ -1,4 +1,5 @@
 #include "Character.h"
+#include "Item.h"
 
 Character::Character(std::string name) {
     this->name = name;
@@ -43,4 +44,19 @@ int Character::getFirstAliveMonster() {
 
 void Character::replaceMonster(int index, Monster monster) {
     monsters.at(index) = monster;
+}
+
+void Character::addItem(Item* item) {
+    inventory.push_back(item);
+}
+
+std::vector<Item*>& Character::getInventory() {
+    return inventory;
+}
+
+Character::~Character() {
+    for(auto item : inventory)
+    {
+        delete item;
+    }
 }

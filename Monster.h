@@ -4,7 +4,7 @@
 #include <vector>
 #include <string>
 
-class item;
+class Item;
 class StatusEffect;
 
 class Monster
@@ -33,6 +33,8 @@ public:
     std::vector<StatusEffect*>& getStatuses();
 
     void processStatuses();
+
+    ~Monster();
 };
 
 #endif

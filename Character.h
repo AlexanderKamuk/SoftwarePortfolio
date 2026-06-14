@@ -27,5 +27,7 @@ public:
 
     std::vector<Item*>& getInventory();
 
+    ~Character();
+
 };
 #endif

@@ -1,3 +1,0 @@
-/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles/main.dir
-/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles/edit_cache.dir
-/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles/rebuild_cache.dir

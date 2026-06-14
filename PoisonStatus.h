@@ -8,7 +8,7 @@ class PoisonStatus : public StatusEffect
 public:
     PoisonStatus();
 
-    void apply(Monster& monster) override;
+    void onTurn(Monster& monster) override;
 };
 
 #endif

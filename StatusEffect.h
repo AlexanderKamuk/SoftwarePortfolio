@@ -13,7 +13,7 @@ protected:
 public:
     StatusEffect(std::string name, int duration);
 
-    virtual void apply(Monster& monster);
+    virtual void onTurn(Monster& monster) = 0;
 
     bool isExpired();
 
