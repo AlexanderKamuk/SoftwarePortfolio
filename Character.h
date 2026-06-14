@@ -23,5 +23,9 @@ public:
 
     void replaceMonster(int index, Monster monster);
 
+    void addItem(Item* item);
+
+    std::vector<Item*>& getInventory();
+
 };
 #endif
