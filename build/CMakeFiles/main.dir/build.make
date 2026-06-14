@@ -139,13 +139,88 @@ CMakeFiles/main.dir/Monster.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/Monster.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Monster.cpp -o CMakeFiles/main.dir/Monster.cpp.s
 
+CMakeFiles/main.dir/Item.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/Item.cpp.o: /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Item.cpp
+CMakeFiles/main.dir/Item.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/main.dir/Item.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/Item.cpp.o -MF CMakeFiles/main.dir/Item.cpp.o.d -o CMakeFiles/main.dir/Item.cpp.o -c /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Item.cpp
+
+CMakeFiles/main.dir/Item.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/Item.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Item.cpp > CMakeFiles/main.dir/Item.cpp.i
+
+CMakeFiles/main.dir/Item.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/Item.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Item.cpp -o CMakeFiles/main.dir/Item.cpp.s
+
+CMakeFiles/main.dir/FireBomb.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/FireBomb.cpp.o: /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/FireBomb.cpp
+CMakeFiles/main.dir/FireBomb.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/main.dir/FireBomb.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/FireBomb.cpp.o -MF CMakeFiles/main.dir/FireBomb.cpp.o.d -o CMakeFiles/main.dir/FireBomb.cpp.o -c /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/FireBomb.cpp
+
+CMakeFiles/main.dir/FireBomb.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/FireBomb.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/FireBomb.cpp > CMakeFiles/main.dir/FireBomb.cpp.i
+
+CMakeFiles/main.dir/FireBomb.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/FireBomb.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/FireBomb.cpp -o CMakeFiles/main.dir/FireBomb.cpp.s
+
+CMakeFiles/main.dir/PoisonStatus.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/PoisonStatus.cpp.o: /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/PoisonStatus.cpp
+CMakeFiles/main.dir/PoisonStatus.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/main.dir/PoisonStatus.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/PoisonStatus.cpp.o -MF CMakeFiles/main.dir/PoisonStatus.cpp.o.d -o CMakeFiles/main.dir/PoisonStatus.cpp.o -c /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/PoisonStatus.cpp
+
+CMakeFiles/main.dir/PoisonStatus.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/PoisonStatus.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/PoisonStatus.cpp > CMakeFiles/main.dir/PoisonStatus.cpp.i
+
+CMakeFiles/main.dir/PoisonStatus.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/PoisonStatus.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/PoisonStatus.cpp -o CMakeFiles/main.dir/PoisonStatus.cpp.s
+
+CMakeFiles/main.dir/StatusEffect.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/StatusEffect.cpp.o: /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/StatusEffect.cpp
+CMakeFiles/main.dir/StatusEffect.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/main.dir/StatusEffect.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/StatusEffect.cpp.o -MF CMakeFiles/main.dir/StatusEffect.cpp.o.d -o CMakeFiles/main.dir/StatusEffect.cpp.o -c /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/StatusEffect.cpp
+
+CMakeFiles/main.dir/StatusEffect.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/StatusEffect.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/StatusEffect.cpp > CMakeFiles/main.dir/StatusEffect.cpp.i
+
+CMakeFiles/main.dir/StatusEffect.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/StatusEffect.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/StatusEffect.cpp -o CMakeFiles/main.dir/StatusEffect.cpp.s
+
+CMakeFiles/main.dir/Dungeon.cpp.o: CMakeFiles/main.dir/flags.make
+CMakeFiles/main.dir/Dungeon.cpp.o: /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Dungeon.cpp
+CMakeFiles/main.dir/Dungeon.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/main.dir/Dungeon.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/Dungeon.cpp.o -MF CMakeFiles/main.dir/Dungeon.cpp.o.d -o CMakeFiles/main.dir/Dungeon.cpp.o -c /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Dungeon.cpp
+
+CMakeFiles/main.dir/Dungeon.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/main.dir/Dungeon.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Dungeon.cpp > CMakeFiles/main.dir/Dungeon.cpp.i
+
+CMakeFiles/main.dir/Dungeon.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/main.dir/Dungeon.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Dungeon.cpp -o CMakeFiles/main.dir/Dungeon.cpp.s
+
 # Object files for target main
 main_OBJECTS = \
 "CMakeFiles/main.dir/main.cpp.o" \
 "CMakeFiles/main.dir/Battle.cpp.o" \
 "CMakeFiles/main.dir/Character.cpp.o" \
 "CMakeFiles/main.dir/Game.cpp.o" \
-"CMakeFiles/main.dir/Monster.cpp.o"
+"CMakeFiles/main.dir/Monster.cpp.o" \
+"CMakeFiles/main.dir/Item.cpp.o" \
+"CMakeFiles/main.dir/FireBomb.cpp.o" \
+"CMakeFiles/main.dir/PoisonStatus.cpp.o" \
+"CMakeFiles/main.dir/StatusEffect.cpp.o" \
+"CMakeFiles/main.dir/Dungeon.cpp.o"
 
 # External object files for target main
 main_EXTERNAL_OBJECTS =
@@ -155,9 +230,14 @@ main: CMakeFiles/main.dir/Battle.cpp.o
 main: CMakeFiles/main.dir/Character.cpp.o
 main: CMakeFiles/main.dir/Game.cpp.o
 main: CMakeFiles/main.dir/Monster.cpp.o
+main: CMakeFiles/main.dir/Item.cpp.o
+main: CMakeFiles/main.dir/FireBomb.cpp.o
+main: CMakeFiles/main.dir/PoisonStatus.cpp.o
+main: CMakeFiles/main.dir/StatusEffect.cpp.o
+main: CMakeFiles/main.dir/Dungeon.cpp.o
 main: CMakeFiles/main.dir/build.make
 main: CMakeFiles/main.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable main"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/main.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

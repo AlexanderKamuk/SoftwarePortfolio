@@ -177,6 +177,54 @@ Character.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Character.cpp.s
 .PHONY : Character.cpp.s
 
+Dungeon.o: Dungeon.cpp.o
+.PHONY : Dungeon.o
+
+# target to build an object file
+Dungeon.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Dungeon.cpp.o
+.PHONY : Dungeon.cpp.o
+
+Dungeon.i: Dungeon.cpp.i
+.PHONY : Dungeon.i
+
+# target to preprocess a source file
+Dungeon.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Dungeon.cpp.i
+.PHONY : Dungeon.cpp.i
+
+Dungeon.s: Dungeon.cpp.s
+.PHONY : Dungeon.s
+
+# target to generate assembly for a file
+Dungeon.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Dungeon.cpp.s
+.PHONY : Dungeon.cpp.s
+
+FireBomb.o: FireBomb.cpp.o
+.PHONY : FireBomb.o
+
+# target to build an object file
+FireBomb.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/FireBomb.cpp.o
+.PHONY : FireBomb.cpp.o
+
+FireBomb.i: FireBomb.cpp.i
+.PHONY : FireBomb.i
+
+# target to preprocess a source file
+FireBomb.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/FireBomb.cpp.i
+.PHONY : FireBomb.cpp.i
+
+FireBomb.s: FireBomb.cpp.s
+.PHONY : FireBomb.s
+
+# target to generate assembly for a file
+FireBomb.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/FireBomb.cpp.s
+.PHONY : FireBomb.cpp.s
+
 Game.o: Game.cpp.o
 .PHONY : Game.o
 
@@ -201,6 +249,30 @@ Game.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Game.cpp.s
 .PHONY : Game.cpp.s
 
+Item.o: Item.cpp.o
+.PHONY : Item.o
+
+# target to build an object file
+Item.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Item.cpp.o
+.PHONY : Item.cpp.o
+
+Item.i: Item.cpp.i
+.PHONY : Item.i
+
+# target to preprocess a source file
+Item.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Item.cpp.i
+.PHONY : Item.cpp.i
+
+Item.s: Item.cpp.s
+.PHONY : Item.s
+
+# target to generate assembly for a file
+Item.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Item.cpp.s
+.PHONY : Item.cpp.s
+
 Monster.o: Monster.cpp.o
 .PHONY : Monster.o
 
@@ -224,6 +296,54 @@ Monster.s: Monster.cpp.s
 Monster.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/Monster.cpp.s
 .PHONY : Monster.cpp.s
+
+PoisonStatus.o: PoisonStatus.cpp.o
+.PHONY : PoisonStatus.o
+
+# target to build an object file
+PoisonStatus.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/PoisonStatus.cpp.o
+.PHONY : PoisonStatus.cpp.o
+
+PoisonStatus.i: PoisonStatus.cpp.i
+.PHONY : PoisonStatus.i
+
+# target to preprocess a source file
+PoisonStatus.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/PoisonStatus.cpp.i
+.PHONY : PoisonStatus.cpp.i
+
+PoisonStatus.s: PoisonStatus.cpp.s
+.PHONY : PoisonStatus.s
+
+# target to generate assembly for a file
+PoisonStatus.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/PoisonStatus.cpp.s
+.PHONY : PoisonStatus.cpp.s
+
+StatusEffect.o: StatusEffect.cpp.o
+.PHONY : StatusEffect.o
+
+# target to build an object file
+StatusEffect.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/StatusEffect.cpp.o
+.PHONY : StatusEffect.cpp.o
+
+StatusEffect.i: StatusEffect.cpp.i
+.PHONY : StatusEffect.i
+
+# target to preprocess a source file
+StatusEffect.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/StatusEffect.cpp.i
+.PHONY : StatusEffect.cpp.i
+
+StatusEffect.s: StatusEffect.cpp.s
+.PHONY : StatusEffect.s
+
+# target to generate assembly for a file
+StatusEffect.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/StatusEffect.cpp.s
+.PHONY : StatusEffect.cpp.s
 
 main.o: main.cpp.o
 .PHONY : main.o
@@ -264,12 +384,27 @@ help:
 	@echo "... Character.o"
 	@echo "... Character.i"
 	@echo "... Character.s"
+	@echo "... Dungeon.o"
+	@echo "... Dungeon.i"
+	@echo "... Dungeon.s"
+	@echo "... FireBomb.o"
+	@echo "... FireBomb.i"
+	@echo "... FireBomb.s"
 	@echo "... Game.o"
 	@echo "... Game.i"
 	@echo "... Game.s"
+	@echo "... Item.o"
+	@echo "... Item.i"
+	@echo "... Item.s"
 	@echo "... Monster.o"
 	@echo "... Monster.i"
 	@echo "... Monster.s"
+	@echo "... PoisonStatus.o"
+	@echo "... PoisonStatus.i"
+	@echo "... PoisonStatus.s"
+	@echo "... StatusEffect.o"
+	@echo "... StatusEffect.i"
+	@echo "... StatusEffect.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

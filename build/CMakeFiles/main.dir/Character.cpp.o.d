@@ -120,4 +120,5 @@ CMakeFiles/main.dir/Character.cpp.o: \
  /usr/include/c++/13/bits/stl_vector.h \
  /usr/include/c++/13/bits/stl_bvector.h \
  /usr/include/c++/13/bits/vector.tcc \
- /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Monster.h
+ /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Monster.h \
+ /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Item.h

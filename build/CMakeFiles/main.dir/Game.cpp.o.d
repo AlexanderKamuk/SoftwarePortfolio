@@ -159,4 +159,7 @@ CMakeFiles/main.dir/Game.cpp.o: \
  /usr/include/c++/13/bits/basic_ios.tcc \
  /usr/include/c++/13/bits/ostream.tcc /usr/include/c++/13/istream \
  /usr/include/c++/13/bits/istream.tcc \
- /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Battle.h
+ /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Battle.h \
+ /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/FireBomb.h \
+ /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Item.h \
+ /home/alexander-kamuk/projects/softwareprojects/porteføljeOpgSoftwareUdvikling/Dungeon.h
