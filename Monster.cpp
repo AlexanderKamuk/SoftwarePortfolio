@@ -20,6 +20,10 @@ std::string Monster::getName() {
 
 void Monster::takeDamage(int damage) {
     hp -= damage;
+
+    if(hp < 0) {
+        hp = 0;
+    }
 }
 
 bool Monster::isAlive() {
