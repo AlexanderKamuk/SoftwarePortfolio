@@ -1,9 +1,9 @@
 #include "Monster.h"
 
 Monster::Monster(std::string name, int hp, int strength) {
-    name = name;
-    hp = hp;
-    strength = strength;
+    this->name = name;
+    this->hp = hp;
+    this->strength = strength;
 }
 
 int Monster::getHp() {
