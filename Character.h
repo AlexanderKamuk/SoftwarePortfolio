@@ -17,6 +17,7 @@ public:
     std::string getName();
     int getMonsterCount();
     Monster& getMonster(int index);
+    int getFirstAliveMonster();
 
 };
 #endif
