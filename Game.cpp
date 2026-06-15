@@ -105,29 +105,24 @@ void Game::adventure() {
     Monster& playerMonster = player->getMonster(monsterChoice - 1);
 
     Battle battle;
-    bool won = battle.fight(playerMonster, enemy);
+    bool won = false;
 
-    if(won) {
-        std::cout << "you won \n";
+    while(player->hasMonstersLeft() && enemy.isAlive()) {
+        int monsterIndex = player->getFirstAliveMonster();
 
-        int capture;
+        Monster& currentMonster = player->getMonster(monsterIndex);
 
-        std::cout << "capture monster?\n" 
-        << "1. yes\n"
-        << "2. no\n";
+        std::cout
+            << currentMonster.getName()
+            << " enters battle!\n";
 
-        std::cin >> capture;
-
-        if (capture == 1) {
-            player->addMonster(enemy);
-        }
-    }
-    else if(!won) {
-        std::cout << "enemy won you lose \n";
+        won = battle.fight(currentMonster, enemy);
     }
 
-    else {
-        std::cout << "some kind of error happened \n";
+    if(enemy.isAlive()) {
+        std::cout << "all your monsters are defeated\n";
+
+        return;
     }
 
 }
