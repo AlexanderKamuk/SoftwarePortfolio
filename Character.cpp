@@ -40,3 +40,7 @@ int Character::getFirstAliveMonster() {
     }
     return -1;
 }
+
+void Character::replaceMonster(int index, Monster monster) {
+    monsters.at(index) = monster;
+}
