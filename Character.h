@@ -19,5 +19,7 @@ public:
     Monster& getMonster(int index);
     int getFirstAliveMonster();
 
+    void replaceMonster(int index, Monster monster);
+
 };
 #endif
