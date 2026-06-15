@@ -77,6 +77,11 @@ void Game::adventure() {
     
     Monster weakGoblin("Weak Goblin", 4, 2);
     Monster strongGoblin("Strong Goblin", 8, 3);
+    Monster strongerGoblin("Stronger Goblin", 10, 4);
+    Monster strongestGoblin("Strongest Goblin", 15, 5);
+    Monster monkeyKing("Monkey King", 30, 5);
+    Monster unicorn("Unicorn", 50, 8);
+    Monster dragon("Dragon", 100, 10);
 
     int choice;
 
