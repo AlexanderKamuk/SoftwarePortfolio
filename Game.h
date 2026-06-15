@@ -13,5 +13,7 @@ public:
     Game();
     void run();
 
+    ~Game();
+
 };
 #endif

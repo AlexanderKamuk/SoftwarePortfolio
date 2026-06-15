@@ -1,8 +1,13 @@
 #include "Game.h"
 #include <iostream>
+#include "Battle.h"
 
 Game::Game() {
     player = nullptr;
+}
+
+Game::~Game() {
+    delete player;
 }
 
 void Game::run() {
@@ -49,6 +54,10 @@ void Game::createCharacter() {
     std::cout << "Enter Character name\n";
     std::cin >> name;
 
+    if(player != nullptr) {
+        delete player;
+    }
+
     player = new Character(name);
 
     player->addMonster(Monster("Horse", 4, 1));
@@ -65,5 +74,61 @@ void Game::adventure() {
     }
 
     std::cout << "Adventure startet\n";
+    
+    Monster weakGoblin("Weak Goblin", 4, 2);
+    Monster strongGoblin("Strong Goblin", 8, 3);
+
+    int choice;
+
+    std::cout << "\nChoose enemy:\n";
+    std::cout << "1. Weak Goblin\n";
+    std::cout << "2. Strong Goblin\n";
+
+    std::cin >> choice;
+
+    Monster enemy = weakGoblin;
+
+    if(choice == 2) {
+        enemy = strongGoblin;
+    }
+
+    std::cout << "Choose your monster:\n";
+
+    for(int i = 0; i < player->getMonsterCount(); ++i) {
+        std::cout << i + 1 << ". " << player->getMonster(i).getName() << std::endl;
+    }
+
+    int monsterChoice;
+
+    std::cin >> monsterChoice;  
+
+    Monster& playerMonster = player->getMonster(monsterChoice - 1);
+
+    Battle battle;
+    bool won = battle.fight(playerMonster, enemy);
+
+    if(won) {
+        std::cout << "you won \n";
+
+        int capture;
+
+        std::cout << "capture monster?\n" 
+        << "1. yes\n"
+        << "2. no\n";
+
+        std::cin >> capture;
+
+        if (capture == 1) {
+            player->addMonster(enemy);
+        }
+    }
+    else if(!won) {
+        std::cout << "enemy won you lose \n";
+    }
+
+    else {
+        std::cout << "some kind of error happened \n";
+    }
 
 }
+
