@@ -1,0 +1,33 @@
+#include "Character.h"
+
+Character::Character(std::string name) {
+    this->name = name;
+}
+
+void Character::addMonster(Monster monster) {
+    if(monsters.size() < 4) {
+        monsters.push_back(monster);
+    }
+}
+
+bool Character::hasMonstersLeft() {
+    for(Monster monster : monsters) {
+        if(monster.isAlive()) {
+            return true;
+        }
+    }
+    return false;
+    
+}
+
+std::string Character::getName() {
+    return name;
+}
+
+int Character::getMonsterCount() {
+    return monsters.size();
+}
+
+Monster& Character::getMonster(int index) {
+    return monsters.at(index);
+}

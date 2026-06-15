@@ -1,5 +1,5 @@
-#ifndef MONSTER_H
-#define MONSTER_H
+#ifndef CHARACTER_H
+#define CHARACTER_H
 #include <string>
 #include <vector>
 #include "Monster.h"
@@ -14,6 +14,9 @@ public:
 
     void addMonster(Monster monster);
     bool hasMonstersLeft();
+    std::string getName();
+    int getMonsterCount();
+    Monster& getMonster(int index);
 
 };
 #endif
