@@ -57,3 +57,13 @@ void Game::createCharacter() {
 
     std::cout << "Character created\n";
 }
+
+void Game::adventure() {
+    if(player == nullptr) {
+        std::cout << "Create a character first\n";
+        return;
+    }
+
+    std::cout << "Adventure startet\n";
+
+}
