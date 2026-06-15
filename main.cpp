@@ -2,6 +2,7 @@
 #include "Character.h"
 #include "Game.h"
 #include "Monster.h"
+#include <ctime>
 
 int main() {
     

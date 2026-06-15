@@ -103,31 +103,56 @@ void Game::adventure() {
         std::cout << i + 1 << ". " << player->getMonster(i).getName() << std::endl;
     }
 
-    int monsterChoice;
-
-    std::cin >> monsterChoice;  
-
-    Monster& playerMonster = player->getMonster(monsterChoice - 1);
+ 
 
     Battle battle;
-    bool won = false;
+    while(enemy.isAlive()) {
+        if(!player->hasMonstersLeft()) {
+            std::cout << "All your monsters are defeated!\n";
+            return;
+        }
 
-    while(player->hasMonstersLeft() && enemy.isAlive()) {
         int monsterIndex = player->getFirstAliveMonster();
+
+        if(monsterIndex == -1) {
+            std::cout << "No alive monsters found!\n";
+            return;
+        }
 
         Monster& currentMonster = player->getMonster(monsterIndex);
 
-        std::cout
-            << currentMonster.getName()
-            << " enters battle!\n";
+        std::cout << currentMonster.getName() << " enters battle!\n";
 
-        won = battle.fight(currentMonster, enemy);
+        bool won = battle.fight(currentMonster, enemy);
+
+        if(!won)
+        {
+            std::cout << currentMonster.getName() << " was defeated!\n";
+        }
     }
+    if(!enemy.isAlive()) {
+        std::cout << "\nYou defeated the enemy!\n";
 
-    if(enemy.isAlive()) {
-        std::cout << "all your monsters are defeated\n";
+        int captureChoice;
 
-        return;
+        std::cout << "Do you want to capture it?\n";
+        std::cout << "1. Yes\n";
+        std::cout << "2. No\n";
+
+        std::cin >> captureChoice;
+
+        if(captureChoice == 1) {
+            if(player->getMonsterCount() < 4) {
+                player->addMonster(enemy);
+
+                std::cout << enemy.getName()
+                        << " was captured!\n";
+            }
+            else {
+                std::cout << "You already have 4 monsters!\n";
+                std::cout << "Use replace system (not implemented yet)\n";
+            }
+        }
     }
 
 }
