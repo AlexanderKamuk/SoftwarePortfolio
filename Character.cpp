@@ -31,3 +31,12 @@ int Character::getMonsterCount() {
 Monster& Character::getMonster(int index) {
     return monsters.at(index);
 }
+
+int Character::getFirstAliveMonster() {
+    for(int i = 0; i < monsters.size(); ++i) {
+        if(monsters[i].isAlive()) {
+            return i;
+        }
+    }
+    return -1;
+}
