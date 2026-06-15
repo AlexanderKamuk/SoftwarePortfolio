@@ -41,3 +41,19 @@ void Game::mainMenu() {
 while(choice != 0);
 
 }
+
+
+void Game::createCharacter() {
+    std::string name;
+
+    std::cout << "Enter Character name\n";
+    std::cin >> name;
+
+    player = new Character(name);
+
+    player->addMonster(Monster("Horse", 4, 1));
+
+    player->addMonster(Monster("Horse", 4, 1));
+
+    std::cout << "Character created\n";
+}
