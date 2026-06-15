@@ -1,0 +1,27 @@
+#include "Monster.h"
+
+Monster::Monster(std::string name, int hp, int strength) {
+    name = name;
+    hp = hp;
+    strength = strength;
+}
+
+int Monster::getHp() {
+    return hp;
+}
+
+int Monster::getStrength() {
+    return strength;
+}
+
+std::string Monster::getName() {
+    return name;
+}
+
+void Monster::takeDamage(int damage) {
+    hp -= 1;
+}
+
+bool Monster::isAlive() {
+    return hp > 0;
+}
